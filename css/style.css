@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+/* Page Background */
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: #F8F9FA;
+    background-image: radial-gradient(#FFECE8 1px, transparent 1px);
+    background-size: 20px 20px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #2D3436;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background: #FFFFFF;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    padding: 15px 30px;
+    font-size: 26px;
+    font-weight: 800;
+    color: #FF4757; /* Suitable appetizing color for all backgrounds */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #EAEAEA;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    color: #FF4757 !important;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #FF6B81 !important;
+}
+
+/* Main Container */
+.container, .form-box {
+    background: #FFFFFF;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    margin: 60px auto;
+    padding: 40px 30px;
+    width: 380px;
+    animation: slideUp 0.6s ease-out;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Headings */
+h1, h2 {
+    color: #111;
+    font-weight: 800;
+    margin-bottom: 24px;
+    letter-spacing: -0.5px;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+    width: 100%;
+    padding: 14px 16px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 2px solid #EEEEEE;
+    background: #FAFAFA;
+    color: #333;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    box-shadow: none;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    background: #FFFFFF;
+    border-color: #FF4757;
+    box-shadow: 0 0 0 4px rgba(255, 71, 87, 0.1);
+}
+
+/* Common Button Style */
+.btn, input[type="submit"], button {
+    display: inline-block;
+    padding: 14px 24px;
+    margin: 5px;
+    border-radius: 12px;
+    text-decoration: none;
+    border: none;
+    background: linear-gradient(135deg, #FF416C 0%, #FF4B2B 100%);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: inherit;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 6px 20px rgba(255, 75, 43, 0.3);
+}
+
+.btn:hover, input[type="submit"]:hover, button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(255, 75, 43, 0.4);
+    background: linear-gradient(135deg, #FF416C 0%, #FF4B2B 100%);
+}
+
+.btn:active, input[type="submit"]:active, button:active {
+    transform: translateY(1px);
+    box-shadow: 0 4px 10px rgba(255, 75, 43, 0.2);
+}
+
+/* Remove/Logout Buttons */
+.logout, .remove-btn {
+    background: #FFFFFF;
+    color: #FF4757;
+    border: 2px solid #FF4757;
+    box-shadow: none;
+}
+
+.logout:hover, .remove-btn:hover {
+    background: #FFF0F2;
+    box-shadow: 0 4px 12px rgba(255, 71, 87, 0.15);
+    color: #FF4757;
+}
+
+.remove-btn {
+    font-size: 13px;
+    padding: 8px 16px;
+}

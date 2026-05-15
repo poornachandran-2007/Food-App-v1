@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+    <display-name>FoodApp</display-name>
+
+    <!-- ================= LOGIN SERVLET ================= -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.foodapp.LoginServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/LoginServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- ================= REGISTER SERVLET ================= -->
+    <servlet>
+        <servlet-name>RegisterServlet</servlet-name>
+        <servlet-class>com.foodapp.RegisterServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>RegisterServlet</servlet-name>
+        <url-pattern>/RegisterServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- ================= ORDER SERVLET ================= -->
+    <servlet>
+        <servlet-name>OrderServlet</servlet-name>
+        <servlet-class>com.foodapp.OrderServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>OrderServlet</servlet-name>
+        <url-pattern>/OrderServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- ================= CART SERVLET ================= -->
+    <servlet>
+        <servlet-name>CartServlet</servlet-name>
+        <servlet-class>com.foodapp.CartServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CartServlet</servlet-name>
+        <url-pattern>/CartServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- ================= LOGOUT SERVLET ================= -->
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>com.foodapp.LogoutServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/LogoutServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= ADMIN SERVLET ================= -->
+    <servlet>
+        <servlet-name>AdminServlet</servlet-name>
+        <servlet-class>com.foodapp.AdminServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AdminServlet</servlet-name>
+        <url-pattern>/AdminServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= CART BADGE SERVLET ================= -->
+    <servlet>
+        <servlet-name>CartBadgeServlet</servlet-name>
+        <servlet-class>com.foodapp.CartBadgeServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CartBadgeServlet</servlet-name>
+        <url-pattern>/CartBadgeServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= REVIEW SERVLET ================= -->
+    <servlet>
+        <servlet-name>ReviewServlet</servlet-name>
+        <servlet-class>com.foodapp.ReviewServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ReviewServlet</servlet-name>
+        <url-pattern>/ReviewServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= ORDER HISTORY SERVLET ================= -->
+    <servlet>
+        <servlet-name>OrderHistoryServlet</servlet-name>
+        <servlet-class>com.foodapp.OrderHistoryServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>OrderHistoryServlet</servlet-name>
+        <url-pattern>/OrderHistoryServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= COUPON SERVLET ================= -->
+    <servlet>
+        <servlet-name>CouponServlet</servlet-name>
+        <servlet-class>com.foodapp.CouponServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CouponServlet</servlet-name>
+        <url-pattern>/CouponServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= WISHLIST SERVLET ================= -->
+    <servlet>
+        <servlet-name>WishlistServlet</servlet-name>
+        <servlet-class>com.foodapp.WishlistServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>WishlistServlet</servlet-name>
+        <url-pattern>/WishlistServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= PROFILE SERVLET ================= -->
+    <servlet>
+        <servlet-name>ProfileServlet</servlet-name>
+        <servlet-class>com.foodapp.ProfileServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ProfileServlet</servlet-name>
+        <url-pattern>/ProfileServlet</url-pattern>
+    </servlet-mapping>
+
+</web-app>
